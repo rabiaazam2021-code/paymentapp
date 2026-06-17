@@ -1,15 +1,13 @@
-import { initializeApp } from 'firebase/app';
-import { getFirestore } from 'firebase/firestore';
+import { initializeApp } from "firebase/app";
+import { getFirestore } from "firebase/firestore";
 
-// Yahan apni woh keys paste karein jo Console se mili thi
 const firebaseConfig = {
-  apiKey: "AIzaSyDl8iEVL6-744jOyxR4a4wWg0DLFFqZA7c",
-  authDomain: "paymentapp-55fd3.firebaseapp.com",
-  projectId: "paymentapp-55fd3",
-  storageBucket: "paymentapp-55fd3.firebasestorage.app",
-  messagingSenderId: "620437664817",
-  appId: "1:620437664817:web:b926c57d5feb0e8ca49110",
-  measurementId: "G-JTB7FS3KN8"
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID
 };
 
 const app = initializeApp(firebaseConfig);
